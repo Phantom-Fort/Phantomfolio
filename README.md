@@ -1,88 +1,79 @@
 # Phantomfolio
 
-![Phantomfolio](https://github.com/Phantom-Fort/Phantom-Portfolio/blob/main/images/banner.png)
+The personal site of **Ayomiposi Ayoola** — security engineer working on AI-agent
+authorization, offensive security and verified vulnerability research.
 
-Welcome to **Phantomfolio**, a personal portfolio website showcasing my skills, certifications, projects, and experiences as a cybersecurity professional.
-
-![image](https://github.com/user-attachments/assets/3b97b7a7-81af-4c3f-98ff-50f5bf18fde6)
-
-## 🚀 Live Demo
-
-You can view the live version of this portfolio hosted on **GitHub Pages**:
-
-🔗 [Phantomfolio](https://phantom-fort.github.io/Phantomfolio/)
-
-## 📌 Features
-
-- **About Me:** Introduction and career journey.
-- **Skills & Expertise:** Display of cybersecurity and technical skills.
-- **Certifications:** Showcase of earned certifications.
-- **Projects:** Highlight of past projects with links to GitHub repositories.
-- **Blog Section:** Insights on security research and tutorials.
-- **Contact Me:** Direct links to professional profiles and contact details.
-
-## 🛠️ Technologies Used
-
-- **Frontend:** HTML, CSS, JavaScript
-- **Styling:** CSS Flexbox, Grid
-- **Deployment:** GitHub Pages
-
-## 📂 Project Structure
-
-```
-phantom-portfolio/
-├── index.html          # Main homepage
-├── assets/             # Styles, scripts, and images
-│   ├── css/
-│   │   ├── style.css   # Main CSS file
-│   ├── js/
-│   │   ├── script.js   # JavaScript functionality
-│   ├── images/         # Portfolio images and assets
-├── pages/              # Additional portfolio pages (projects, blog, contact)
-├── README.md           # Project documentation
-```
-
-## 🚀 Getting Started
-
-To run this project locally:
-
-1. **Clone the repository**:
-   ```sh
-   git clone https://github.com/Phantom-Fort/Phantomfolio.git
-   ```
-
-2. **Navigate to the project directory**:
-   ```sh
-   cd Phantomfolio
-   ```
-
-3. **Open the `index.html` file in a browser**.
-
-## 🎯 Deployment
-
-This project is hosted using **GitHub Pages**:
-
-1. Go to your GitHub repository settings.
-2. Navigate to the **Pages** section.
-3. Set the branch to `main`.
-4. Your portfolio will be available at `https://phantom-fort.github.io/Phantomtfolio/`.
-
-## 🤝 Contributing
-
-If you'd like to contribute:
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature-name`).
-3. Commit your changes (`git commit -m "Added a new feature"`).
-4. Push to the branch (`git push origin feature-name`).
-5. Open a Pull Request.
-
-## 📬 Contact
-
-- **LinkedIn:** [Ayomiposi Ayoola](http://www.linkedin.com/in/ayoola-ayomiposi-phantom)
-- **X:** [@Phantom_Fort](https://x.com/Phantom_Secure)
-- **Email:** posiayoola@gmail.com
+**Live:** https://phantom-fort.github.io/Phantomfolio/
 
 ---
-💻 **Phantom Portfolio** - Designed & Maintained by Ayoola Ayomiposi
 
+## What is in here
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | The whole site — one page, hand-written markup |
+| `css/styles.css` | Design system, layout and responsive rules |
+| `js/main.js` | Navigation, scroll reveals, heatmap, GitHub sync, lightbox |
+| `js/contributions.js` | 12 months of contribution data (regenerated periodically) |
+| `assets/` | Résumé, the *Beyond IAM* paper, its figure, and the portrait |
+| `images/` | Certificate images used in the credentials section |
+
+No frameworks, no build step, no tracking. Plain HTML, CSS and a little
+JavaScript — served straight from GitHub Pages.
+
+## Sections
+
+1. **Hero** — positioning, live(ish) numbers and current work.
+2. **Thesis** — *authorized agency*, the operating principles behind the work, and
+   the *Beyond IAM* research paper with its Agent Action Envelope figure.
+3. **Selected work** — SecureGraph, the open-source Phantix Pentest Agent,
+   PhantomWatch, the wireless vulnerability detector and CySearch.
+4. **Research & disclosure** — the PrestaShop REST API CVE, the *Beyond IAM*
+   framework, ARKX agent-security CTF, the Phantom wallet audit, incident
+   response and the AGV Protocol audit.
+5. **Open source** — merged-PR and contribution stats, a contribution heatmap,
+   repository cards hydrated from the GitHub API, and contributions to
+   OWASP/Nettacker, AGV-Protocol and Phantix Labs.
+6. **Experience** — the full timeline from 2020 to today.
+7. **Capabilities** — AI/agent security, offensive security, engineering and
+   assurance.
+8. **Credentials** — education, certifications, and verifiable certificate
+   images (click to enlarge).
+9. **Contact** — direct email, copy-to-clipboard, social and company links.
+
+## Updating the résumé
+
+The résumé lives at `assets/ayomiposi-ayoola-resume.pdf` and is linked from the
+hero, the navigation, the mobile menu and the contact list. Either replace that
+file, or point those `href`s at an external link (e.g. Google Drive) — they are
+marked with a `RESUME:` comment in `index.html`.
+
+## Updating the numbers
+
+- **Merged PRs / contributions** are rendered from `js/contributions.js` and the
+  stat markup in `index.html`. Regenerate the contribution data from the GitHub
+  GraphQL API's `contributionCalendar` (365 days) and paste the counts in.
+- **Repository cards** carry static fallback metadata and are refreshed in the
+  browser from `api.github.com` on page load. If the API is rate-limited, the
+  static values remain — the page never breaks.
+
+## Local preview
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+Any static server works; there is nothing to compile.
+
+## Deployment
+
+Pushes to `main` deploy through `.github/workflows/static.yml` (GitHub Pages
+Actions). The workflow uploads the repository root as the site artifact — no
+build step required.
+
+---
+
+© Ayomiposi Ayoola · [GitHub](https://github.com/Phantom-Fort) ·
+[LinkedIn](https://www.linkedin.com/in/ayomiposi-ayoola) ·
+[X](https://x.com/Phantom_Secure)
