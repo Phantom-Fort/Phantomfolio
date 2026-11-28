@@ -24,6 +24,7 @@
   function closeMenu() {
     if (!mobileMenu || mobileMenu.hidden) return;
     mobileMenu.hidden = true;
+    document.body.classList.remove("menu-open");
     toggle.setAttribute("aria-expanded", "false");
     toggle.setAttribute("aria-label", "Open menu");
   }
@@ -35,6 +36,7 @@
         closeMenu();
       } else {
         mobileMenu.hidden = false;
+        document.body.classList.add("menu-open");
         toggle.setAttribute("aria-expanded", "true");
         toggle.setAttribute("aria-label", "Close menu");
       }
