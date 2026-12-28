@@ -29,8 +29,8 @@ JavaScript — served straight from GitHub Pages.
 3. **Selected work** — SecureGraph, the open-source Phantix Pentest Agent,
    PhantomWatch, the wireless vulnerability detector and CySearch.
 4. **Research & disclosure** — the PrestaShop REST API CVE, the *Beyond IAM*
-   framework, ARKX agent-security CTF, the Phantom wallet audit, incident
-   response and the AGV Protocol audit.
+   framework, ARKX agent-security CTF, the Phantom wallet audit
+   and the AGV Protocol audit.
 5. **Open source** — merged-PR and contribution stats, a contribution heatmap,
    repository cards hydrated from the GitHub API, and contributions to
    OWASP/Nettacker, AGV-Protocol and Phantix Labs.
@@ -75,5 +75,5 @@ build step required.
 ---
 
 © Ayomiposi Ayoola · [GitHub](https://github.com/Phantom-Fort) ·
-[LinkedIn](https://www.linkedin.com/in/ayomiposi-ayoola) ·
+[LinkedIn](https://www.linkedin.com/in/ayoola-ayomiposi-phantom) ·
 [X](https://x.com/Phantom_Secure)
