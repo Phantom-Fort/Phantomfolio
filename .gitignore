@@ -1,0 +1,3 @@
+# Built from posts/ on every deploy
+blog/
+__pycache__/
